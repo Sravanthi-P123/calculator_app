@@ -1,0 +1,6 @@
+# syntax:
+# variable_name = value
+name = "sravanthi"
+age = 18
+print(name)
+print(age)
